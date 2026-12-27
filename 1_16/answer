@@ -1,0 +1,15 @@
+https://georgevacadroid-web-service.onrender.com
+
+I deployed the containerized web application from exercise 1.08
+using Render as the cloud provider.
+
+I connected my GitHub repository to Render and selected Docker
+as the runtime environment. I configured the root directory as
+1_08 so Render could locate the Dockerfile.
+
+Render built the Docker image and started the container.
+The application listens on port 10000 and is accessible through
+a public HTTPS URL.
+
+I verified the deployment by checking the deployment logs,
+which showed a successful HTTP 200 response.
